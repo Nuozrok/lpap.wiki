@@ -2,7 +2,7 @@
 Note to editor
 Please be mindful to be self consistent with the wiki
 Copy/Paste the template below to add a command
-Please update contents
+Please update the #Contents section
 Please retain alphabetization
 --> 
 
