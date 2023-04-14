@@ -150,6 +150,8 @@ Compares the win rate of a hero for games which are above average match length t
 ### Arguments
 `hero` The name of the hero whose winrate will be analyzed. This argument only accepts specific values which are automatically suggested as you type the name of a [dota hero](https://www.opendota.com/heroes).
 
+# Utility
+
 ## pictureofday
 Posts an image of Campbell's chicken noodle soup. Command still in development.
 
