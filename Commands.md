@@ -38,10 +38,11 @@ COMMAND DESCRIPTION
     2. [dotawhentoend](#dotawhentoend)
 
 3. [Utility](#Utility)
-    1. [pictureofday](#pictureofday)
-    2. [ping](#ping)
-    3. [server](#server)
-    4. [user](#user)
+    1. [help](#help)
+    2. [pictureofday](#pictureofday)
+    3. [ping](#ping)
+    4. [server](#server)
+    5. [user](#user)
 
 # Music
 ## forward
@@ -151,6 +152,9 @@ Compares the win rate of a hero for games which are above average match length t
 `hero` The name of the hero whose winrate will be analyzed. This argument only accepts specific values which are automatically suggested as you type the name of a [dota hero](https://www.opendota.com/heroes).
 
 # Utility
+
+## help
+Links to this page and to the [issue tracker](https://github.com/Nuozrok/lpap/issues).
 
 ## pictureofday
 Posts an image of Campbell's chicken noodle soup. Command still in development.
