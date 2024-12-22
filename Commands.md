@@ -37,12 +37,20 @@ COMMAND DESCRIPTION
     1. [dotarefreshcache](#dotarefreshcache)
     2. [dotawhentoend](#dotawhentoend)
 
-3. [Utility](#Utility)
+3. [DEADLOCK](#DEADLOCK)
+    1. [deadlockaddaccount](#deadlockaddaccount)
+    2. [deadlockpatchnotes](#deadlockpatchnotes)
+    3. [deadlockrefreshcache](#deadlockrefreshcache)
+    4. [deadlockstats](#deadlockstats)
+    5. [hayes](#hayes)
+
+5. [Utility](#Utility)
     1. [help](#help)
     2. [pictureofday](#pictureofday)
     3. [ping](#ping)
     4. [server](#server)
-    5. [user](#user)
+    5. [test_pagination](#test_pagination)
+    6. [user](#user)
 
 # Music
 ## forward
