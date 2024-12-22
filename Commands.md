@@ -151,7 +151,7 @@ Compares the win rate of a hero for games which are above average match length t
 ### Arguments
 `hero` The name of the hero whose winrate will be analyzed. This argument only accepts specific values which are automatically suggested as you type the name of a [dota hero](https://www.opendota.com/heroes).
 
-#DEADLOCK
+# DEADLOCK
 
 ## deadlockaddaccount
 Used to Tell the Deadlock Bot what Steam Profiles correspond to which Username, so that deadlock stats can be grabbed
