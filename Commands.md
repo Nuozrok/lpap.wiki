@@ -151,19 +151,47 @@ Compares the win rate of a hero for games which are above average match length t
 ### Arguments
 `hero` The name of the hero whose winrate will be analyzed. This argument only accepts specific values which are automatically suggested as you type the name of a [dota hero](https://www.opendota.com/heroes).
 
+#DEADLOCK
+
+## deadlockaddaccount
+Used to Tell the Deadlock Bot what Steam Profiles correspond to which Username, so that deadlock stats can be grabbed
+
+### Arguments 
+`account` Steam Profile URL, containing the steamID3 of the relevant user.  For example, https://steamcommunity.com/profiles/76561198020953635/ for Michael.  Note that for legacy profiles, parsing is not being done, so a website such as https://steamid.io/ may need to be used to convert to the format above
+
+## deadlockpatchnotes
+Pull latest patch notes from Deadlock website + a link to see the actual patch notes.  paginated, so keeps track of historical patch notes as well.  If patch note is too large for deadlock API to handle, then there is a link to see the rest of the info on the forums
+
+## deadlockrefreshcache
+used to update deadlock hero-level metadata. Run this if a new hero gets added to deadlock, or if details for an existing hero are changed.
+
+## deadlockstats
+Analyze recent encounters for the past 30 days between a deadlock player and a certain hero.  Look at # of games played / won, KDA, and average net worth of the hero, and split it up based on who was playing the hero (the player themselves, a teammate, or an enemy).
+
+### Arguments 
+`account` the username of an account as obtained from the steam API.  This account data can be refreshed using the /deadlockaddaccount command
+<br> `hero` The hero in particular that is to be analyzed.  List of heroes can be refreshed by running /deadlockrefreshcache.
+
+## hayes
+loses the game.
+
 # Utility
 
 ## help
 Links to this page and to the [issue tracker](https://github.com/Nuozrok/lpap/issues).
 
 ## pictureofday
-Posts an image of Campbell's chicken noodle soup. Command still in development.
+Posts an image of Campbell's chicken noodle soup.
 
 ## ping
 Tests server connection to the bot and the bot's connection to discord API. Bot will reply with 'Pong!' if successful.
 
 ## server
 Tests server connection to the bot and the bot's connection to discord API. Bot will reply with the server name and number of server members if successful.
+
+## test_pagination
+Tests server connection to the bot and the bot's connection to discord API. Bot will reply with multiple pages of Chicken Noodle Soup.
+
 
 ## user
 Tests server connection to the bot and the bot's connection to discord API. Bot will reply with the name of the user that issued the command and the date the user joined the server if successful.
